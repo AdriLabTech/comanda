@@ -1,0 +1,28 @@
+# Sistema y editores
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/*
+!.vscode/extensions.json
+*.swp
+
+# Secretos y configuración local
+.env
+.env.*
+!.env.example
+*.pfx
+*.key
+
+# .NET
+bin/
+obj/
+*.user
+TestResults/
+
+# Angular / Node
+node_modules/
+dist/
+.angular/
+
+# Rust
+target/
